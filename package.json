@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/tecnologia-y-sosteni",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a tecnologia-y-sosteni",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/tecnologia-y-sosteni.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/tecnologia-maquinaria-alimentos/"
+    },
+    "homepage": "https://bitcu.co/tecnologia-maquinaria-alimentos/"
+}
